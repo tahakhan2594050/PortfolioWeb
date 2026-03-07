@@ -303,16 +303,13 @@ img {
 .nav__menu {
   display: flex;
   justify-content: center;
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
 }
 
 .nav__list {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  row-gap: .5rem;
+  column-gap: 3rem;
 }
 
 .nav__link {
